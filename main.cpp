@@ -34,18 +34,35 @@ void swap_values() {
     (void)b;
 }
 
+void divisor_count() {
+    int n = 36;
+    int count = 0;
+    for (int d = 1; d <= n; ++d) {
+        if (n % d == 0) count += 1;
+    }
+    (void)count;
+}
+
+void shift_left() {
+    unsigned int n = 7u;
+    unsigned int shifted = n << 4;
+    (void)shifted;
+}
+
 extern "C" int bright_prism();
-extern "C" void gentle_maple();
-extern "C" void radiant_boulder();
-extern "C" void mellow_orbit();
+extern "C" void radiant_delta();
+extern "C" void quiet_willow();
+extern "C" void cobalt_prism();
 
 int main() {
     count_multiples();
     min_of_two();
     vector_reverse();
     swap_values();
-    gentle_maple();
-    radiant_boulder();
-    mellow_orbit();
+    divisor_count();
+    shift_left();
+    radiant_delta();
+    quiet_willow();
+    cobalt_prism();
     return bright_prism();
 }
